@@ -7,91 +7,108 @@
       "id": "surf_lantern",
       "name": "Lantern",
       "author": "Slipline team",
-      "description": "A gentle first surf: four wide 5:4 ramps in a straight line with short, forgiving gaps. Hold the strafe key toward the ramp and look where you want to go.",
+      "description": "The warm-up: six 5:4 ramps in a straight line, switching sides each time. Hold the strafe key toward the ramp and look where you want to go.",
       "difficulty": 1,
       "tags": [
         "surf",
         "linear",
         "beginner"
       ],
-      "version": 1,
+      "version": 2,
       "file": "surf_lantern.map",
-      "size": 8024,
-      "sha256": "7cc928b2242c7f0e934298609767103d3267618671a48fb2c15f79deae767396",
+      "size": 9885,
+      "sha256": "2c67a58c7608dda0c82a3c258590034559d2a0dcb6cf25bffb8e4eafc45c671b",
       "preview": "previews/surf_lantern.png"
+    },
+    {
+      "id": "surf_glacier",
+      "name": "Glacier",
+      "author": "Slipline team",
+      "description": "A staged run in the classic style: four stages of long, wide, flowing ramps, each ending on a big platform where the course turns before you drop into the next stage. Built for learning to carry speed.",
+      "difficulty": 2,
+      "tags": [
+        "surf",
+        "staged",
+        "flowing"
+      ],
+      "version": 1,
+      "file": "surf_glacier.map",
+      "size": 17475,
+      "sha256": "e23624a0168aa95c07eb7f7600a627e678aa4f398f968fea6c4e1f76b42f1803",
+      "preview": "previews/surf_glacier.png"
     },
     {
       "id": "surf_cascade",
       "name": "Cascade",
       "author": "Slipline team",
-      "description": "A long staircase of ramps that keep dropping away beneath you. Each landing is lower than the last, so speed keeps building. Watch the steeper 3:2 ramps near the end.",
+      "description": "A long staircase of ramps that keep dropping away, each gap wider than the last. Speed keeps building, and the steeper 3:2 ramps at the bottom punish a lazy line.",
       "difficulty": 2,
       "tags": [
         "surf",
         "linear",
         "speed"
       ],
-      "version": 1,
+      "version": 2,
       "file": "surf_cascade.map",
-      "size": 9906,
-      "sha256": "2c37a1bab09f9dbf5b747745b9f6e1d87ddcc87c22a23dea048a6a291d666231",
+      "size": 11796,
+      "sha256": "723186a33c26584c59b8f68ae49978c41a6b2e8f01a00182e3ba6b78823000cc",
       "preview": "previews/surf_cascade.png"
     },
     {
       "id": "surf_switchback",
       "name": "Switchback",
       "author": "Slipline team",
-      "description": "An S-shaped course: a sweeping 90-degree bend to the left, a straight, then a bend back to the right, each built from short angled ramps. Keep your speed through the corners.",
+      "description": "A winding course: a 90-degree bend left, a bend back right, then a last bend left, each built from short angled 3:2 ramps. Keep your speed through the corners.",
       "difficulty": 3,
       "tags": [
         "surf",
         "turns"
       ],
-      "version": 1,
+      "version": 2,
       "file": "surf_switchback.map",
-      "size": 12497,
-      "sha256": "cded944c74a375a89ccfaaca00bb01dac667242ef1068da5d62b89c56dce1b85",
+      "size": 15018,
+      "sha256": "490f8530412f93b6b44a50949aab98c44b1d173c7406d36089a935b3b9d32655",
       "preview": "previews/surf_switchback.png"
     },
     {
       "id": "surf_driftwood",
       "name": "Driftwood",
       "author": "Slipline team",
-      "description": "Surf, hop, surf. Two ramp sections joined by a row of floating blocks you bunny hop across (autobhop is on: hold jump). Strafe in the air to line up each block.",
+      "description": "Surf, hop, surf, hop, surf. Two rows of floating blocks to bunny hop across (autobhop is on: hold jump) between steep 3:2 ramp sections. Strafe in the air to line up each block.",
       "difficulty": 3,
       "tags": [
         "surf",
         "bhop",
         "mixed"
       ],
-      "version": 1,
+      "version": 2,
       "file": "surf_driftwood.map",
-      "size": 14018,
-      "sha256": "bdf92ad3c1c7fd3429f20e238fffc9b52a1fdc8e44fe2d9a29059d29ea34112d",
+      "size": 21976,
+      "sha256": "889df040222cf0e6b8c35d867399569c98de253065745195b5f62d9d46a94fc7",
       "preview": "previews/surf_driftwood.png"
     },
     {
       "id": "surf_needle",
       "name": "Needle",
       "author": "Slipline team",
-      "description": "Narrow, steep 2:1 ramps with real gaps between them. Hard to hold and quick to throw you off; small corrections only.",
+      "description": "Narrow, steep 2:1 ramps with real gaps between them and a bend each way. Hard to hold and quick to throw you off; small corrections only.",
       "difficulty": 4,
       "tags": [
         "surf",
         "steep",
         "narrow"
       ],
-      "version": 1,
+      "version": 2,
       "file": "surf_needle.map",
-      "size": 10027,
-      "sha256": "f7ebad7fa669c8bb7e2dfa1091d737d6972c758c4fc4796b54ce9940f05b331c",
+      "size": 12565,
+      "sha256": "3a01ee2db1f1911604d156dce2b17ca721c3ecda68c2d8b6ae896d7ebf30dd99",
       "preview": "previews/surf_needle.png"
     },
     {
       "id": "surf_aurora",
       "name": "Aurora",
       "author": "Slipline team",
-      "description": "The expert run: steep narrow ramps, wide gaps that need full air strafes, a bend each way, a bhop break and a long final drop. Every section asks for clean speed.",
+      "description": "The expert run: knife-edge 2:1 ramps, wide gaps that need full air strafes, bends both ways, two bhop breaks and a long final drop. Every section asks for clean speed.",
       "difficulty": 5,
       "tags": [
         "surf",
@@ -99,10 +116,10 @@
         "turns",
         "steep"
       ],
-      "version": 1,
+      "version": 2,
       "file": "surf_aurora.map",
-      "size": 16351,
-      "sha256": "77adfe367402d6cffa15f10fd84534d5b890717d961956346f9dc0bf6ba28266",
+      "size": 24893,
+      "sha256": "b60bd19e2dab247c745d80ec17bdf58c20b88301759e419c7064dd5f88423ea6",
       "preview": "previews/surf_aurora.png"
     }
   ]
